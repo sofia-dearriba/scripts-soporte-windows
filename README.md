@@ -1,4 +1,4 @@
-# 🖥️ Scripts de Soporte Técnico - Windows
+Scripts de Soporte Técnico - Windows
 
 **Autor:** Sofia Dearriba  
 **GitHub:** [sofia-dearriba](https://github.com/sofia-dearriba)  
@@ -6,14 +6,14 @@
 
 ---
 
-## 📋 Descripción
+Descripción
 
 Colección de scripts de automatización para tareas frecuentes de soporte técnico en entornos Windows 10/11.  
 Desarrollados para optimizar el tiempo de resolución de incidencias comunes en mesa de ayuda.
 
 ---
 
-## 🛠️ Scripts disponibles
+Scripts disponibles
 
 | Script | Descripción |
 |--------|-------------|
@@ -23,8 +23,7 @@ Desarrollados para optimizar el tiempo de resolución de incidencias comunes en 
 | `verificar_disco.bat` | Verifica espacio disponible en disco |
 
 ---
-
-## 💻 Tecnologías utilizadas
+Tecnologías utilizadas
 
 - Batch Script (.bat)
 - PowerShell (.ps1)
@@ -32,7 +31,7 @@ Desarrollados para optimizar el tiempo de resolución de incidencias comunes en 
 
 ---
 
-## 🚀 Cómo usar
+Cómo usar
 
 1. Descargar el script deseado
 2. Ejecutar como **Administrador**
@@ -40,7 +39,7 @@ Desarrollados para optimizar el tiempo de resolución de incidencias comunes en 
 
 ---
 
-## 📚 Contexto
+Contexto
 
 Proyecto desarrollado como complemento práctico a la formación en  
 **Tecnicatura Superior en Programación - UTN Medrano**
